@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>POOJA REGADDA | Quality Analyst & Business Analyst</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    /* --- Photo Section Styling --- */
+    .about-section {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 2rem;
+    }
+
+    .about-text {
+      flex: 1 1 55%;
+    }
+
+    .about-photo {
+      flex: 1 1 35%;
+      display: flex;
+      justify-content: center;
+    }
+
+    .about-photo img {
+      max-width: 600px;
+      height: 200px;
+      border-radius: 100px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+      object-fit: cover;
+    }
+
+    @media (max-width: 768px) {
+      .about-section {
+        flex-direction: column;
+        text-align: center;
+      }
+      .about-text, .about-photo {
+        flex: 1 1 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV / HEADER -->
+  <header class="site-header">
+    <div class="navbar">
+      <div class="brand-block">
+        <h1>POOJA REGADDA</h1>
+        <p>Quality Analyst & Business Analyst</p>
+      </div>
+      <nav class="nav-links">
+        <a class="active" href="index.html">Home</a>
+        <a href="skills.html">Skills</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrapper">
+
+    <!-- HERO -->
+    <section class="hero-card">
+      <span class="badge">Actively looking · Quality Analyst & Business Analyst</span>
+
+      <div class="hero-topline">
+        <div class="hero-head">
+          <h2>
+            I translate messy business requirements into testable reality —
+            Improving software quality, compliance, and decision-making speed.
+          </h2>
+          <p class="hero-sub">
+            Master's in Business Analytics & Information Systems, University of South Florida (GPA 3.8).
+            5+ years across compliance, and healthcare delivery systems.
+          </p>
+        </div>
+
+        <div class="hero-meta">
+          <div>Tampa, FL</div>
+          <div>Open to QA / BA roles</div>
+        </div>
+      </div>
+
+      <div class="cta-row">
+        <a class="btn-primary" href="skills.html">View My Skills</a>
+        <a class="btn-outline" href="contact.html">Get in Touch</a>
+      </div>
+    </section>
+
+    <!-- ABOUT ME (with photo) -->
+    <section class="section-card">
+      <div class="section-header">
+        <h3>About Me</h3>
+      </div>
+
+      <div class="about-section">
+        <div class="about-text">
+          <p class="section-desc">
+            I’m a data-driven Quality Analyst and Business Analyst who believes QA is not just about
+            finding bugs but about protecting business value. I’ve helped prevent $50K+ in overpayments
+            in healthcare systems, reduced crash rates in production mobile apps by 25%, and cut onboarding
+            errors in compliance software by 40%. I partner with product, engineering, and stakeholders
+            to make sure what gets shipped is the right thing — not just the working thing.
+          </p>
+        </div>
+
+        <div class="about-photo">
+          <img src="images/pooja-photo.png" alt="Pooja Regadda portrait" />
+        </div>
+      </div>
+    </section>
+
+    <!-- CASE STUDIES -->
+    <section class="section-card">
+      <div class="section-header">
+        <h3>Highlighted Work</h3>
+      </div>
+      <p class="section-desc">
+        A few examples of how I combine analytics, testing discipline, and stakeholder alignment
+        to improve product outcomes.
+      </p>
+
+      <div class="case-grid">
+
+        <!-- CASE 1 -->
+        <article class="case-card">
+          <div class="case-role">QA Test Analyst · University of South Florida · Aug 2023 – May 2025</div>
+          <div class="case-title">Intelligent Defect Prioritization for Bulls Connect (iOS / Android)</div>
+          <ul class="case-points">
+            <li>Authored and executed 200+ test cases across mobile platforms.</li>
+            <li>Used Postman + SQL to eliminate API → DB mapping issues.</li>
+            <li>Applied AI/ML insights to prioritize high-risk defects faster.</li>
+          </ul>
+          <div class="impact-box">
+            Result: +35% KPI improvement, -25% mobile crashes, -10% ambiguous requirement defects.
+          </div>
+        </article>
+
+        <!-- CASE 2 -->
+        <article class="case-card">
+          <div class="case-role">Software QA Engineer II · Mitratech · Jul 2022 – Jul 2023</div>
+          <div class="case-title">Automation & Compliance Stability in Tracker I9</div>
+          <ul class="case-points">
+            <li>Built and maintained Selenium automation for high-risk flows.</li>
+            <li>Integrated automated suites into Jenkins CI/CD for continuous feedback.</li>
+            <li>Partnered with PMs to tighten acceptance criteria and compliance validation logic.</li>
+          </ul>
+          <div class="impact-box">
+            Result: 40% fewer onboarding errors, 20% fewer release rollbacks, 30% drop in compliance tickets.
+          </div>
+        </article>
+
+        <!-- CASE 3 -->
+        <article class="case-card">
+          <div class="case-role">Software Engineer in Test · Gainwell Technologies · Aug 2019 – Jul 2022</div>
+          <div class="case-title">Healthcare Claims Integrity & Cost Protection</div>
+          <ul class="case-points">
+            <li>Designed 100+ targeted test cases using XML and Oracle queries.</li>
+            <li>Detected and resolved claim logic defects that would have caused $50K+ in annual overpayment.</li>
+            <li>Improved exception handling in high-risk birth/eligibility cases.</li>
+          </ul>
+          <div class="impact-box">
+            Result: +15% claim adjudication accuracy, -10% false positives, 100% on-time delivery across sprints.
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div>© <span>POOJA REGADDA</span> · Quality & Business Analyst</div>
+    <div>Based in Tampa, FL · Open to relocation and hybrid roles</div>
+  </footer>
+
+</body>
+</html>
